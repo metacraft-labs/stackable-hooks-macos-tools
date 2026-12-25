@@ -3,9 +3,7 @@
 # replacements for the SIP-protected system binaries that a monitored process
 # tree shells out to (/bin/sh, /bin/cat, /usr/bin/grep, …).
 #
-# WHY THIS EXISTS (SIP / AMFI rationale — see
-# reprobuild-specs/Portable-Macos-Sandbox-Tools.milestones.org and
-# codetracer-specs §16.7.8):
+# WHY THIS EXISTS (SIP / AMFI rationale):
 #   On macOS 26 / Apple Silicon, System Integrity Protection strips
 #   DYLD_INSERT_LIBRARIES when a binary under /bin, /sbin, /usr/bin, /usr/sbin
 #   is exec'd, and AMFI SIGKILLs a *copy* of a restricted platform binary on
